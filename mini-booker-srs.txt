@@ -1,0 +1,35 @@
+Software Requirements Specification (SRS)
+
+Project: Mini Movie Ticket Booker
+
+1. Introduction
+
+The Mini Movie Ticket Booker is a simple console application that allows users to view currently showing movies and purchase tickets.
+
+2. Functional Requirements
+
+REQ-1: View Movies
+The system shall display a list of available movies, including their title, age rating (e.g., G, PG-13, R), and the price per ticket.
+
+REQ-2: Ticket Purchase
+The user shall be able to select a movie and specify the quantity of tickets they wish to buy.
+
+REQ-3: Transaction Limit
+To prevent scalping, the system shall strictly limit ticket purchases to a maximum of 5 tickets per transaction.
+
+REQ-4: Age Verification
+If a user attempts to buy tickets for a movie with an 'R' rating, the system must prompt the user for their age. If the user is under 17, the transaction must be blocked.
+
+REQ-5: Student Discount
+During checkout, the system shall ask the user if they are a student. If the user answers "yes", a 20% discount must be applied to the final total cost.
+
+3. Non-Functional Requirements
+
+NFR-1: Performance
+The system shall process a ticket purchase and display the final total cost within 1 second of the user entering the ticket quantity.
+
+NFR-2: Usability
+The console interface shall provide clear, plain-text error messages when invalid input (e.g., entering letters instead of numbers for ticket quantity) is provided.
+
+NFR-3: Reliability
+The application must handle unexpected user inputs gracefully and shall not crash or throw unhandled exceptions during the selection or checkout processes.
